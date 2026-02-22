@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RADIO</title>
+</head>
+<body>
+    <form action="/action">
+        <div>
+            <input type="radio" name="fruit" id="apple" >
+            <label for="apple"> apple</label>
+
+            <input type="radio" name="fruit" id="banana" >
+            <label for="banana"> banana</label>
+
+            <input type="radio" name="fruit" id="cherry" >
+            <label for="cherry"> cherry</label>
+        </div>
+
+        <div>
+            Choose your profession
+            <select name="profession" id="profession">
+                <option>Select your profession</option>
+                <option value="stu">Student</option>
+                <option value="tea">Teacher</option>
+                <option value="dev">Developer</option>
+                <option value="ass">Assistant</option>
+            </select>
+        </div>
+
+        <div>
+            <input type="range" min="0" max="100" name="vol" id="vol">
+            <label for="Volume">Volume</label>
+
+            <input type="range" min="0" max="100" name="ring">
+            <label for="Ringtone">Ringtone</label>
+        </div>
+
+        <div>
+            <label for="Feedback">Feedback</label>
+            <textarea name="Feedback" id="Feedback" placeholder="Write your Feedback"></textarea>
+        </div>
+        <button>Submit</button>
+    </form>
+</body>
+</html>

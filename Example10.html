@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="/action">
+       <div>
+        <label for="Username">Name: </label>
+        <input type="text" id="Username" name="user">
+       </div>
+
+       <div>
+        <label for="sex">Sex: </label>
+
+        <input type="radio" name="sex" id="male" value="male">
+        <label for="male">male</label>
+
+        <input type="radio" name="sex" id="female" value="female">
+        <label for="female">female</label>
+       </div>
+
+
+       <div>
+        <label for="country">Country: </label>
+        <select name="country" id="country">
+            <option>Select a country</option>
+            <option value="IND">India</option>
+            <option value="JPN">Japan</option>
+            <option value="INDO">Indonesia</option>
+            <option value="US">USA</option>
+            <option value="UK">England</option>
+            <option value="CHI">China</option>
+            <option value="AUS">Australia</option>
+        </select> 
+       </div>
+
+       <div>
+        <label for="Message">Message: </label>
+        <textarea name="Message" id="Message" cols="30" rows="5"></textarea>
+       </div>
+
+       <div>
+        <label for="Subscribe">Subscribe ?</label>
+        <input type="radio" name="Sub" id="Subscribe">
+       </div>
+
+       <div>
+        <button>Submit</button>
+       </div>
+    </form>
+</body>
+</html>
